@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tsnandha.github.io/sitemap.xml
